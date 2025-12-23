@@ -19,7 +19,7 @@ search_box.send_keys("Selenium Python tutorial")
 search_box.send_keys(Keys.RETURN)
 
 # Optional: Wait to see results
-time.sleep(5)
+time.sleep(7)
 
 # Step 6: Close the browser
 driver.quit()
